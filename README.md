@@ -1,8 +1,12 @@
 <div align="center">
 
-# OPYT
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dmitrii-fedorenko/opyt-bez-opyta/main/brand/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dmitrii-fedorenko/opyt-bez-opyta/main/brand/logo-light.svg">
+  <img alt="OPYT" src="https://raw.githubusercontent.com/dmitrii-fedorenko/opyt-bez-opyta/main/brand/logo-light.svg" width="270">
+</picture>
 
-### Human & AI Operating Ecosystem
+**Human &amp; AI Operating Ecosystem. Beyond Boundaries.**
 
 *Connecting people, businesses, skills and opportunities.*
 
@@ -79,6 +83,6 @@ This is the public project overview. Application source code, internal architect
 
 <div align="center">
 
-**OPYT · Building beyond the boundaries of traditional work.**
+**OPYT · Beyond Boundaries.**
 
 </div>
